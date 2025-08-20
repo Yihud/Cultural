@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&display=swap');
+
+:root {
+  --azul-escuro: #1e3d59;
+  --alto-contraste-fundo: #000000;
+  --alto-contraste-texto: #ffffff;
+  --alto-contraste-link: #ffd700;
+}
+
+body {
+  font-size: 1rem;
+  font-family: 'Merriweather', serif;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+h1, h2 {
+  color: var(--azul-escuro);
+  font-weight: bold;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  background-image: linear-gradient(to right, #1e3d59, #30597a);
+  color: white;
+}
+
+.nav-link {
+  font-weight: bold;
+}
+
+.font-source a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.font-source a:hover {
+  text-decoration: underline;
+}
+
+footer i {
+  font-size: 1.5rem;
+}
+
+.menu-acessibilidade {
+  position: fixed;
+  top: 2rem;
+  right: 20px;
+  z-index: 1000;
+}
+
+.opcoes-acessibilidade {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.apresenta-lista {
+  display: block;
+}
+
+/* Acessibilidade: alto contraste */
+.alto-contraste {
+  background-color: var(--alto-contraste-fundo) !important;
+  color: var(--alto-contraste-texto) !important;
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste main,
+.alto-contraste section {
+  background-color: var(--alto-contraste-fundo) !important;
+  color: var(--alto-contraste-texto) !important;
+}
+
+.alto-contraste a,
+.alto-contraste .nav-link,
+.alto-contraste .font-source a {
+  color: var(--alto-contraste-link) !important;
+}
+
+.alto-contraste .btn-primary,
+.alto-contraste .formulario button {
+  background-color: var(--alto-contraste-link) !important;
+  color: var(--alto-contraste-fundo) !important;
+}
+
+.alto-contraste img {
+  filter: grayscale(100%) brightness(1.2) contrast(1.2);
+  opacity: 0.9;
+}
